@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -18,8 +17,7 @@ export function DesktopNav() {
     const pathname = usePathname();
 
     const isActiveRoute = (href: string) =>
-        pathname === href ||
-        (href !== "/" && pathname.startsWith(`${href}/`));
+        pathname === href || (href !== "/" && pathname.startsWith(`${href}/`));
 
     return (
         <nav
@@ -36,9 +34,7 @@ export function DesktopNav() {
                             <NavigationMenuItem key={item.id}>
                                 <NavigationMenuLink
                                     render={<Link href={item.link} />}
-                                    aria-current={
-                                        isActive ? "page" : undefined
-                                    }
+                                    aria-current={isActive ? "page" : undefined}
                                     className={cn(
                                         "flex items-center gap-2 rounded-md px-3 py-2 text-sm font-medium transition-colors",
                                         "text-muted-foreground hover:bg-accent hover:text-accent-foreground",

@@ -1,4 +1,4 @@
-import { House, Search, PlusCircle, UserRound } from "lucide-react";
+import { House, Search, PlusCircle } from "lucide-react";
 
 export const MAIN_NAV_LINKS = [
     {
@@ -33,3 +33,4 @@ export const AUTH_LINKS = [
         link: "/register",
     },
 ];
+
